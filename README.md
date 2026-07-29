@@ -43,3 +43,5 @@ Instead of asking engineers to interpret thousands of data points, Neuro underst
 Because the future of manufacturing is not more dashboards.
 
 The future is intelligent conversations with your factory.
+
+📝 Add product vision and problem statement
