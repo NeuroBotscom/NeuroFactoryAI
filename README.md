@@ -44,4 +44,3 @@ Because the future of manufacturing is not more dashboards.
 
 The future is intelligent conversations with your factory.
 
-📝 Add product vision and problem statement
