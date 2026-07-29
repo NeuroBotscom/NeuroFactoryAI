@@ -43,4 +43,42 @@ Instead of asking engineers to interpret thousands of data points, Neuro underst
 Because the future of manufacturing is not more dashboards.
 
 The future is intelligent conversations with your factory.
+---
 
+# Core Principles
+
+NeuroFactory AI is built around a small set of principles that guide every architectural and product decision.
+
+## 💬 Conversation First
+
+Manufacturing professionals should interact with their factory using natural language before navigating dashboards.
+
+## 📊 Facts Over Assumptions
+
+Every recommendation must be supported by industrial data.
+
+Neuro never invents information.
+
+## 🔍 Explain Before Recommend
+
+Recommendations without context create uncertainty.
+
+Neuro always explains *why* something is happening before suggesting an action.
+
+## 🏭 Manufacturing Focused
+
+Every feature must solve a real manufacturing problem.
+
+If it doesn't improve decision-making on the plant floor, it doesn't belong in NeuroFactory AI.
+
+## 🌐 Open by Design
+
+Built with open standards, open technologies and an open-source mindset.
+
+## 🤖 AI That Engineers Can Trust
+
+Artificial Intelligence should increase confidence, not replace engineering judgment.
+
+Neuro recommends.
+
+People decide.
