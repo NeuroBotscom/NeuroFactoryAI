@@ -21,3 +21,25 @@ Instead of forcing engineers to interpret dashboards, NeuroFactory AI enables th
 Neuro is not a chatbot.
 
 Neuro is an AI system designed to understand manufacturing operations, explain production events and recommend actions that improve operational performance.
+
+---
+
+# Why NeuroFactory AI Exists
+
+Modern manufacturing generates an enormous amount of operational data every second.
+
+PLCs, SCADA systems, historians, MES platforms, sensors and industrial networks continuously collect valuable information.
+
+Yet, despite having more data than ever before, manufacturing teams still spend hours searching dashboards, exporting spreadsheets and trying to understand what happened.
+
+The problem is no longer collecting industrial data.
+
+The real challenge is transforming that data into decisions.
+
+NeuroFactory AI was created to bridge that gap.
+
+Instead of asking engineers to interpret thousands of data points, Neuro understands manufacturing operations, explains what is happening, identifies potential risks and recommends the next best action.
+
+Because the future of manufacturing is not more dashboards.
+
+The future is intelligent conversations with your factory.
