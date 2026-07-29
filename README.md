@@ -82,3 +82,5 @@ Artificial Intelligence should increase confidence, not replace engineering judg
 Neuro recommends.
 
 People decide.
+
+## ✨ Add Core Principles
